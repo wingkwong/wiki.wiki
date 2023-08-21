@@ -1,1 +1,1 @@
-Welcome to the wiki!
+Welcome to the wiki! Some learning notes will be put here.
