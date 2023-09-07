@@ -8,3 +8,4 @@ Some topics to be explored ...
 - KDD Process in Data Mining
 - Process Mining
 - DataOps
+- Deep Q-networks (DQN)
