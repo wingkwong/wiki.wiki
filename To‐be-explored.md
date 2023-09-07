@@ -6,3 +6,4 @@ Some topics to be explored ...
   - corrective actions
 
 - Different Ways to find LCA
+- KDD Process in Data Mining
