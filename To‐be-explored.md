@@ -7,3 +7,4 @@ Some topics to be explored ...
 - Different Ways to find LCA
 - KDD Process in Data Mining
 - Process Mining
+- DataOps
